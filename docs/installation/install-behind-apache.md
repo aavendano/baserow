@@ -60,7 +60,7 @@ sudo systemctl restart apache2
 
 Baserow needs to know the URL it will be accessed on. We'll assume you will be hosting
 Baserow on a subdomain and so you should set the following environment variable on your
-Baserow deployment (see [Configuring Baserow](./configuration.md) for more details).
+Baserow deployment (see [Configuring Baserow](configuration.md) for more details).
 
 ```
 BASEROW_PUBLIC_URL=http://baserow.example.com
@@ -159,7 +159,7 @@ the
 
 Baserow needs to know the URL it will be accessed on. We'll assume you will be hosting
 Baserow on a subdomain and so you should set the following environment variable on your
-Baserow deployment (see [Configuring Baserow](./configuration.md) for more details).
+Baserow deployment (see [Configuring Baserow](configuration.md) for more details).
 
 ```
 BASEROW_PUBLIC_URL=http://baserow.example.com

@@ -7,7 +7,7 @@ create your own custom table field type for Baserow via a plugin. We are going t
 a integer field which displays as "hello world". Of course a number field with the more
 features already exists, this is just for example purposes. In the end the user can
 create an integer field that only shows a hello world message. We expect that you are
-using the [plugin boilerplate](./boilerplate.md).
+using the [plugin boilerplate](boilerplate.md).
 
 ## Backend
 

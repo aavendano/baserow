@@ -28,7 +28,7 @@ https://www.django-rest-framework.org/
 
 We use pytest to easily and automatically test all the python code. Most of the backend
 code is covered with tests and we like to keep it that way! The code is also tested
-in the [continuous integration pipeline](./code-quality.md). It can also be tested
+in the [continuous integration pipeline](code-quality.md). It can also be tested
 manually in the development environment:
 
 ```bash

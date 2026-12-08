@@ -82,8 +82,8 @@ a single container for maximum ease of use.
 > deployment services such as Google Cloud Run.
 >
 > If you are instead looking for images which are better suited for horizontal
-> scaling (e.g. when using [K8S](./install-with-k8s.md)) then please instead use our
-> [baserow/backend and baserow/web-frontend](./install-with-docker-compose.md) images
+> scaling (e.g. when using [K8S](install-with-k8s.md)) then please instead use our
+> [baserow/backend and baserow/web-frontend](install-with-docker-compose.md) images
 > instead which deploy each Baserow service in its own container independently.
 
 A quick summary of its features are:
@@ -428,7 +428,7 @@ docker run -it \
 This image can also be configured to deploy Baserow in a horizontally scalable way.
 We recommend you first consider using our `baserow/backend` and `baserow/web-frontend`
 single service per container images
-on [K8S](./install-with-k8s.md)/[Helm](install-with-helm.md).
+on [K8S](install-with-k8s.md)/[Helm](install-with-helm.md).
 However, if you just want to easily horizontally scale Baserow on something like
 AWS ECS or Google Cloud Run then the `baserow/baserow` can be used.
 
@@ -437,8 +437,8 @@ AWS ECS or Google Cloud Run then the `baserow/baserow` can be used.
 To deploy this image in a horizontally scalable way you need to ensure all state is
 stored externally and not inside containers or volumes. To do this you will need a:
 
-1. [A PostgreSQL Database](./supported.md)
-2. [A Redis](./supported.md)
+1. [A PostgreSQL Database](supported.md)
+2. [A Redis](supported.md)
 3. One of the following services to upload and download user files from:
     1. AWS S3 or compatable service
     2. Google Cloud Storage

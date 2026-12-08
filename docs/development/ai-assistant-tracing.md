@@ -13,7 +13,7 @@ and where this is going.
 The dev stack ships Phoenix behind the `ai-evals` compose profile (the `ai`
 profile covers only what the assistant itself needs) — see the optional
 services section of
-[running the dev environment with Docker](./running-the-dev-env-with-docker.md).
+[running the dev environment with Docker](running-the-dev-env-with-docker.md).
 In short, in `.env.docker-dev`:
 
 ```bash

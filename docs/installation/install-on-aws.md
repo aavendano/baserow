@@ -9,20 +9,20 @@ knowledge of deploying applications to AWS.
 
 Baserow can be deployed to AWS in the following ways:
 
-1. Deploying the [all-in-one image](./install-with-docker.md) to Fargate/ECS for a
+1. Deploying the [all-in-one image](install-with-docker.md) to Fargate/ECS for a
    horizontally scalable but easy to
    set up deployment. **See below for a detailed guide.**
 2. Using
    this [docker-compose](https://github.com/baserow/baserow/blob/develop/docker-compose.no-caddy.yml)
-   file or our [sample K8S configuration](./install-with-k8s.md) as a starting point to
+   file or our [sample K8S configuration](install-with-k8s.md) as a starting point to
    configure ECS/Fargate tasks for more advanced, production ready, one service per
    container model. **See below for a detailed guide**
-3. Using the [Official Baserow helm chart](./install-with-helm.md) and EKS.
-4. Customizing our [sample K8S configuration](./install-with-k8s.md) and using that with
+3. Using the [Official Baserow helm chart](install-with-helm.md) and EKS.
+4. Customizing our [sample K8S configuration](install-with-k8s.md) and using that with
    EKS.
 5. Installing and using docker/docker-compose on an EC2 instance with
-   our [all-in-one](./install-with-docker.md) or
-   our [one container per service](./install-with-docker-compose.md) docker images.
+   our [all-in-one](install-with-docker.md) or
+   our [one container per service](install-with-docker-compose.md) docker images.
 
 All of these deployment methods will store Baserow's data and state in RDS and S3 making
 switching between them (for example migrating to using EKS later on)
@@ -85,7 +85,7 @@ Run.
 * Harder to isolate failures specific to certain services as the logs per container will
   include multiple services.
     * However, Baserow fully
-      supports [Open Telemetry](./monitoring.md) which lets you hook Baserow up to many
+      supports [Open Telemetry](monitoring.md) which lets you hook Baserow up to many
       cloud application monitoring solutions like Honeycomb, Datadog, NewRelic or a
       Grafana/Loki/Tempo/Prometheus stack.
 
@@ -206,7 +206,7 @@ with 2vCPUs and 4 GB of RAM each to start with. In short, you will want to:
 4. Set the following env variables:
 
 > A full list of all environment variables available can be
-> found [here](./configuration.md).
+> found [here](configuration.md).
 
 | Env variable                  | Description                                                                                                                                                                                                                                                                                                                                                                                                                               |
 | ----------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -225,7 +225,7 @@ with 2vCPUs and 4 GB of RAM each to start with. In short, you will want to:
 | `BASEROW_EXTRA_ALLOWED_HOSTS` | An optional comma-separated list of hostnames which will be added to Baserow’s Django backend ALLOWED_HOSTS setting. Add your ALB IP address here so the health checks it sends are allowed through, or alternatively configure the less secure value `*` to get things running and restrict hosts later once everything is working.                                                                                                      |
 | `BASEROW_JWT_SIGNING_KEY`     | **Must be set so all the containers share the same signing key.** The signing key is used to sign the content of generated tokens. For HMAC signing, this should be a random string with at least as many bits of data as is required by the signing protocol. See [here](https://django-rest-framework-simplejwt.readthedocs.io/en/latest/settings.html#signing-key) for more details. `BASEROW_JWT_SIGNING_KEY_FILE` is also supported. |
 | `SECRET_KEY`                  | **Must be set so all the containers share the same secret key.** The Secret key used by Django for cryptographic signing such as generating secure password reset links and managing sessions. See [here](https://docs.djangoproject.com/en/3.2/ref/settings/#std:setting-SECRET_KEY) for more details. `SECRET_KEY_FILE` is also supported.                                                                                              |
-| `EMAIL_SMTP_*`                | There are a number of SMTP related environment variables documented in our environment variable guide [here](./configuration.md) which will also need to be set so Baserow can send invitation and password reset emails.                                                                                                                                                                                                                 |
+| `EMAIL_SMTP_*`                | There are a number of SMTP related environment variables documented in our environment variable guide [here](configuration.md) which will also need to be set so Baserow can send invitation and password reset emails.                                                                                                                                                                                                                 |
 
 5. Select the desired launch type (we used Fargate).
 6. Set the OS family as Linux.
@@ -431,7 +431,7 @@ the ECS tasks and ALB.
 Let's now deploy each of Baserow's individual services to Fargate/ECS. Make a
 new cluster for Baserow and then proceed to make the following task definitions.
 
-> If you are familiar with K8S then [this sample config](./install-with-k8s.md) gives an
+> If you are familiar with K8S then [this sample config](install-with-k8s.md) gives an
 > overview of the services.
 >
 Alternatively [this docker-compose](https://github.com/baserow/baserow/blob/develop/docker-compose.no-caddy.yml)
@@ -470,7 +470,7 @@ This service is our HTTP REST API service. When creating the task definition you
 | `BASEROW_EXTRA_ALLOWED_HOSTS` | An optional comma-separated list of hostnames which will be added to Baserow’s Django backend ALLOWED_HOSTS setting. Add your ALB IP address here so the health checks it sends are allowed through, or alternatively configure the less secure value `*` to get things running and restrict hosts later once everything is working.                                                                                                      |
 | `BASEROW_JWT_SIGNING_KEY`     | **Must be set so all the containers share the same signing key.** The signing key is used to sign the content of generated tokens. For HMAC signing, this should be a random string with at least as many bits of data as is required by the signing protocol. See [here](https://django-rest-framework-simplejwt.readthedocs.io/en/latest/settings.html#signing-key) for more details. `BASEROW_JWT_SIGNING_KEY_FILE` is also supported. |
 | `SECRET_KEY`                  | **Must be set so all the containers share the same secret key.** The Secret key used by Django for cryptographic signing such as generating secure password reset links and managing sessions. See [here](https://docs.djangoproject.com/en/3.2/ref/settings/#std:setting-SECRET_KEY) for more details. `SECRET_KEY_FILE` is also supported.                                                                                              |
-| `EMAIL_SMTP_*`                | There are a number of SMTP related environment variables documented in our environment variable guide [here](./configuration.md) which will also need to be set so Baserow can send invitation and password reset emails.                                                                                                                                                                                                                 |
+| `EMAIL_SMTP_*`                | There are a number of SMTP related environment variables documented in our environment variable guide [here](configuration.md) which will also need to be set so Baserow can send invitation and password reset emails.                                                                                                                                                                                                                 |
 
 #### 7) The backend ASGI service
 

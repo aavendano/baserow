@@ -27,7 +27,7 @@ Baserow Plugins are only available for self-hosted installations currently and a
 
 ## Installing a Plugin
 
-The [Plugin Installation](./installation.md) guide goes into detail on how to install
+The [Plugin Installation](installation.md) guide goes into detail on how to install
 and uninstall Baserow plugins in the various official Baserow docker images.
 
 Currently, we do not provide an officially supported plugins, however check out our
@@ -37,11 +37,11 @@ made plugins and further discussion.
 ## Step by step plugin creation tutorial
 
 Check out
-our [step by step tutorial on plugin creation using the plugin boilerplate](./boilerplate.md)
+our [step by step tutorial on plugin creation using the plugin boilerplate](boilerplate.md)
 for a quick and easy way to get a plugin started.
 
 ## Creating a Plugin
 
-Finally, the [Plugin Creation](./creation.md) guide explains in more detail how to
+Finally, the [Plugin Creation](creation.md) guide explains in more detail how to
 create your own plugins and publish them for others to use.
 

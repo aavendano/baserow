@@ -6,8 +6,8 @@ underlying architecture of both the backend and the web-frontend.
 
 ## Running linters and tests
 
-If you have the [development environment](./running-the-dev-env-locally.md) up and running
-you can easily run the linters using [just](./justfile.md) commands.
+If you have the [development environment](running-the-dev-env-locally.md) up and running
+you can easily run the linters using [just](justfile.md) commands.
 
 **Backend (from project root or `backend/` directory):**
 

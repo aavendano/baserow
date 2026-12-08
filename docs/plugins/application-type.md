@@ -5,7 +5,7 @@ this can be found in the [introduction](../technical/introduction.md). This is a
 tutorial about how you can add your own application to Baserow via a plugin. We are 
 going to create a text file application. In the end a user can use the "Create new" 
 button to create a text file and add it to a workspace. We expect that you are using the
-[plugin boilerplate](./boilerplate.md).
+[plugin boilerplate](boilerplate.md).
 
 ## Backend
 

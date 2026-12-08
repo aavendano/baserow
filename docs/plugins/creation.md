@@ -9,7 +9,7 @@ plugins to get inspiration from and discuss how to publish your plugin.
 ## Initialize your plugin from the official template
 
 We highly recommend using the
-[Step by step tutorial on plugin creation using the plugin boilerplate](./boilerplate.md)
+[Step by step tutorial on plugin creation using the plugin boilerplate](boilerplate.md)
 which will setup a basic Baserow plugin ready for you to start working on. Please note
 that the boilerplate is outdated and only compatible with version 2.0.6 and lower.
 
@@ -139,7 +139,7 @@ When using `install_plugin.sh --url URL_TO_PLUGIN_TAR_GZ`
 or `install_plugin.sh --git URL_TO_PLUGIN_REPO` the plugin archive/repo should contain a
 single `plugins` folder, inside which there should a single plugin folder following the
 structure above and has the same name as your plugin. By default,
-the [plugin boilerplate](./boilerplate.md) generates a repository with this structure.
+the [plugin boilerplate](boilerplate.md) generates a repository with this structure.
 For example a conforming tar.gz archive should contain something like:
 
 ```
@@ -252,7 +252,7 @@ also make sure to registry a new field type in the frontend registry also.
 The easiest way to share you plugin with others is by making a public git repository
 using GitLab, GitHub or some other git host. Once you have pushed your plugin folder to
 the git repository then anyone can then install your plugin following the steps in
-the [Plugin Installation](./installation.md) guide.
+the [Plugin Installation](installation.md) guide.
 
 Also, please share and post about your plugin on
 our [Plugin community sub-forum](https://community.baserow.io/c/plugins/17)!
@@ -262,8 +262,8 @@ our [Plugin community sub-forum](https://community.baserow.io/c/plugins/17)!
 Check out the following guides in the plugin section which go into more specifics on say
 creating a new field type:
 
-1. [Application Type Guide](./application-type.md)
-1. [Field Type Guide](./field-type.md)
-1. [Field Converter Guide](./field-converter.md)
-1. [View Type Guide](./view-type.md)
-1. [View Filter Type Guide](./view-filter-type.md)
+1. [Application Type Guide](application-type.md)
+1. [Field Type Guide](field-type.md)
+1. [Field Converter Guide](field-converter.md)
+1. [View Type Guide](view-type.md)
+1. [View Filter Type Guide](view-filter-type.md)

@@ -97,32 +97,32 @@ Baserow provides various APIs detailed below:
 
 Everything related to contributing and developing for Baserow.
 
-* [Development environment](./development/development-environment.md): More detailed
+* [Development environment](development/development-environment.md): More detailed
   information on baserow's local development environment.
 * [Running the Dev Environment Locally](development/running-the-dev-env-locally.md): A
   step-by-step guide to run Baserow locally for development.
 * [Running the Dev Environment with Docker](development/running-the-dev-env-with-docker.md): A
   step-by-step guide to run Baserow with Docker for development.
-* [Directory structure](./development/directory-structure.md): The structure of all the
+* [Directory structure](development/directory-structure.md): The structure of all the
   directories in the Baserow repository explained.
-* [Tools](./development/tools.md): The tools (flake8, pytest, eslint, etc) and how to
+* [Tools](development/tools.md): The tools (flake8, pytest, eslint, etc) and how to
   use them.
-* [Code quality](./development/code-quality.md): More information about the code style,
+* [Code quality](development/code-quality.md): More information about the code style,
   quality, choices we made, and how we enforce them.
-* [Debugging](./development/debugging.md): Debugging tools and how to use them.
-* [Create a template](./development/create-a-template.md): Create a template that can be
+* [Debugging](development/debugging.md): Debugging tools and how to use them.
+* [Create a template](development/create-a-template.md): Create a template that can be
   previewed and installed by others.
-* [Justfile reference](./development/justfile.md): Complete reference for all `just` commands
+* [Justfile reference](development/justfile.md): Complete reference for all `just` commands
   available for development.
-* [dev.sh](./development/dev_sh.md): **(Deprecated)** Legacy `./dev.sh` helper script.
+* [dev.sh](development/dev_sh.md): **(Deprecated)** Legacy `./dev.sh` helper script.
   Use `just` commands instead.
-* [IntelliJ setup](./development/intellij-setup.md): How to configure Intellij to work
+* [IntelliJ setup](development/intellij-setup.md): How to configure Intellij to work
   well with Baserow for development purposes.
-* [Feature flags](./development/feature-flags.md): How Baserow uses basic feature flags for optionally
+* [Feature flags](development/feature-flags.md): How Baserow uses basic feature flags for optionally
   enabling unfinished or unready features.
-* [E2E Testing](./development/e2e-testing.md): How to run Baserow's end-to-end tests 
+* [E2E Testing](development/e2e-testing.md): How to run Baserow's end-to-end tests 
   and when to add your own.
-* [Metrics and Logs](./development/metrics-and-logs.md): How to work with metrics and logs
+* [Metrics and Logs](development/metrics-and-logs.md): How to work with metrics and logs
   to aid with monitoring Baserow as a developer.
 * [Backend Tests](development/running-tests.md): A guide on how to run python tests for the backend.
 
@@ -130,21 +130,21 @@ Everything related to contributing and developing for Baserow.
 
 Everything related to custom plugin development.
 
-* [Plugin basics](./plugins/introduction.md): An introduction into Baserow plugins.
-* [Plugin boilerplate](./plugins/boilerplate.md) **Outdated**: Don't reinvent the
+* [Plugin basics](plugins/introduction.md): An introduction into Baserow plugins.
+* [Plugin boilerplate](plugins/boilerplate.md) **Outdated**: Don't reinvent the
   wheel, use the boilerplate for quick plugin development.
-* [Create application](./plugins/application-type.md): Want to create an application
+* [Create application](plugins/application-type.md): Want to create an application
   type? Learn how to do that here.
-* [Create database table view](./plugins/view-type.md): Display table data like a
+* [Create database table view](plugins/view-type.md): Display table data like a
   calendar, Kanban board or however you like by creating a view type.
-* [Create database table view filter](./plugins/view-filter-type.md): Filter the rows of
+* [Create database table view filter](plugins/view-filter-type.md): Filter the rows of
   a view with custom conditions.
-* [Create database table field](./plugins/field-type.md): You can store data in a custom
+* [Create database table field](plugins/field-type.md): You can store data in a custom
   format by creating a field type.
-* [Creata a field converter](./plugins/field-converter.md): Converters alter a field and
+* [Creata a field converter](plugins/field-converter.md): Converters alter a field and
   convert the related data for specific field changes.
 
 ## Other
 
-* [External resources related to Baserow](./other/external-resources.md): A list of
+* [External resources related to Baserow](other/external-resources.md): A list of
   external third party resources.

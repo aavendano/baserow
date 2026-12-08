@@ -1,7 +1,7 @@
 # Evaluating AI Assistant Results
 
 How to read an eval run, compare it to the baseline, and decide whether a
-change is good. Prerequisites: [running evals](./ai-assistant-evals.md),
+change is good. Prerequisites: [running evals](ai-assistant-evals.md),
 [reading a trace](../development/ai-assistant-tracing.md#reading-a-trace).
 
 ## The baseline

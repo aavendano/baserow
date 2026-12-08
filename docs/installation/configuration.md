@@ -344,9 +344,9 @@ back any user uploaded files which are stored in the data/media volume.
 
 If you do not wish to use our default Caddy see the following guides on configuring
 an Apache, NGinx or Traefik to serve user files for you:
-* [Apache](./install-behind-apache.md)
-* [Nginx](./install-behind-nginx.md)
-* [Traefik](./install-with-traefik.md)
+* [Apache](install-behind-apache.md)
+* [Nginx](install-behind-nginx.md)
+* [Traefik](install-with-traefik.md)
 
 
 #### File Service alternatives

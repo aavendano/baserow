@@ -377,7 +377,7 @@ token counts and cost). Failed checks appear in the experiment's `checklist`
 evaluator explanation with their hints. How to compare against the committed
 baseline, classify outcomes (improvement / regression / gap / flake), and
 diagnose failures through traces:
-[evaluating results](./ai-assistant-eval-analysis.md).
+[evaluating results](ai-assistant-eval-analysis.md).
 
 `kuma-docs` runs get a third score, `answer_quality`, from an LLM judge (the
 judge prompt lives in `evals/judge.py`) that grades the answer's correctness,

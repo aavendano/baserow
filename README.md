@@ -55,7 +55,7 @@ going forward at: https://github.com/baserow/baserow.
 ## Get Involved
 
 Join our forum at https://community.baserow.io/. See
-[CONTRIBUTING.md](./CONTRIBUTING.md) for how to get involved.
+[CONTRIBUTING.md](CONTRIBUTING.md) for how to get involved.
 
 ## Installation
 
@@ -73,7 +73,7 @@ Join our forum at https://community.baserow.io/. See
 ## Official documentation
 
 The official documentation can be found on the website at https://baserow.io/docs/index
-or [here](./docs/index.md) inside the repository. The API docs can be found here at
+or [here](docs/index.md) inside the repository. The API docs can be found here at
 https://api.baserow.io/api/redoc/ or if you are looking for the OpenAPI schema here
 https://api.baserow.io/api/schema.json.
 
@@ -94,7 +94,7 @@ Visit [http://localhost:3000](http://localhost:3000) in your browser to see a wo
 version in development mode with hot code reloading and other dev features enabled.
 
 More detailed instructions and more information about the development environment can be
-found at [https://baserow.io/docs/development/development-environment](./docs/development/development-environment.md).
+found at [https://baserow.io/docs/development/development-environment](docs/development/development-environment.md).
 
 ## Why Baserow?
 
@@ -112,6 +112,6 @@ Version: 2.3.3
 
 The official repository can be found at https://github.com/baserow/baserow.
 
-The changelog can be found [here](./changelog.md).
+The changelog can be found [here](changelog.md).
 
 Become a GitHub Sponsor [here](https://github.com/sponsors/bram2w).

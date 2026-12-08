@@ -77,7 +77,7 @@ and deleted via the `baserow.core.handler.CoreHandler` and via the REST API.
 ### Database plugin
 
 More information about the concepts of the database application can be found on the
-[database plugin introduction page](./database-plugin.md).
+[database plugin introduction page](database-plugin.md).
 
 ## Environment variables
 

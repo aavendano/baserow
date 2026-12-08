@@ -6,7 +6,7 @@ information about this can be found on the
 how to create your own custom table view type for Baserow via a plugin. We are going to
 create a calendar view that doesn't really do anything. In the end the user can create 
 a new calendar view that only shows a hello world message. We expect that you are 
-using the [plugin boilerplate](./boilerplate.md).
+using the [plugin boilerplate](boilerplate.md).
 
 ## Backend
 
